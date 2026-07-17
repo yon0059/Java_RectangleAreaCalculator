@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class RectangleAreaCalculator {
+    public static void main(String []args) {
+
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter the length: ");
+        double lengthInput = input.nextDouble();
+
+        System.out.print("Enter the width: ");
+        double widthInput = input.nextDouble();
+
+ 
+        double area = lengthInput * widthInput;
+
+        System.out.println("The area of a rectangle is: " + area);
+
+        input.close();
+    }
+}
